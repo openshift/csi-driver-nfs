@@ -1,1 +1,5 @@
-release-tools/KUBERNETES_CSI_OWNERS_ALIASES
+aliases:
+  shiftstack-team:
+    - gryf
+    - mandre
+    - stephenfin
